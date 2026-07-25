@@ -218,7 +218,7 @@ Example content:
 ```env
 MYSQL_HOST=localhost
 MYSQL_USER=root
-MYSQL_PASSWORD=password
+MYSQL_PASSWORD=your_password_here
 MYSQL_DATABASE=demo_db
 MYSQL_PORT=3306
 ```
@@ -474,3 +474,4 @@ node mcpClient.js get_profile_by_name Jackie
 - `server.js` mounts the MCP proxy
 - Swagger has been updated
 - Frontend supports switching between Direct API and MCP Proxy
+
